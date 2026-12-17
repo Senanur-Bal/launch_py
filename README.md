@@ -26,7 +26,7 @@ Bonus — YAML dosyası (`use_yaml:=true`) ile çalıştırma:
 Bu görüntüde `ros2 launch launch_py iki_kaplumbaga.launch.py use_yaml:=true` komutuyla çalıştırılan bonus YAML modu görülüyor; düğümler parametrelerini `config/iki_kaplumbaga.yaml` dosyasından okuyarak iki kaplumbağayı ayrı pencerelerde hareket ettiriyor.
 
 `rqt_graph` düğüm ve topic bağlantı grafiği:
-![rqt_graph](rqt_graph.png)
+![rqt_graph](rqt_graph.jpeg)
 
 Bu `rqt_graph` diyagramında `/kt1` ve `/kt2` isim alanlarının birbirinden izole olduğu açıkça görülüyor; `/kt1/daire_param_1` yalnızca `/kt1/turtle1/cmd_vel` üzerinden `/kt1/sim` düğümüne, `/kt2/daire_param_2` ise yalnızca `/kt2/turtle1/cmd_vel` üzerinden `/kt2/sim` düğümüne bağlanıyor ve isim alanları arasında çapraz bağlantı bulunmuyor.
 
@@ -95,7 +95,7 @@ launch_py/
 ├── resource/
 │   └── launch_py
 ├── iki_kaplumbaga.jpeg            # Komut satırı argümanlarıyla çalışan iki kaplumbağa görüntüsü
-├── rqt_graph.png                  # Düğüm ve topic bağlantı grafiği
+├── rqt_graph.jpeg                  # Düğüm ve topic bağlantı grafiği
 ├── yaml.jpeg                      # Bonus YAML modu çalıştırma ekran görüntüsü
 ├── package.xml                    # Paket bağımlılıkları (rclpy, turtlesim, launch, launch_ros)
 ├── setup.cfg                      # Kurulum yapılandırması
